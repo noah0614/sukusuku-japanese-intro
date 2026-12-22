@@ -31,7 +31,7 @@
     <!-- ══ 교재 ══ -->
     <div class="nav-section" id="sec-text">
       <button class="section-toggle open" onclick="toggleSection('text')">
-        <span>교재</span><span class="section-count">52</span><span class="toggle-arrow"></span>
+        <span>교재</span><span class="section-count">61</span><span class="toggle-arrow"></span>
       </button>
       <div class="section-items open" id="secitems-text">
 
@@ -193,6 +193,29 @@
     </div>
 
 
+    <div class="month-group" id="group-12">
+      <button class="month-toggle" onclick="toggleMonth('12')">
+        <span>2026년 12월</span><span class="month-count">1</span><span class="toggle-arrow"></span>
+      </button>
+      <div class="month-items" id="items-12">
+        <button class="nav-item" id="nav-1222" onclick="loadSession('Session_20261222.html','nav-1222','12')"><span class="nav-num">12/22(화)</span> 1화. 오렌지데이 <span class="nav-tag">회화</span></button>
+      </div>
+    </div>
+    <div class="month-group" id="group-2701">
+      <button class="month-toggle" onclick="toggleMonth('2701')">
+        <span>2027년 1월</span><span class="month-count">8</span><span class="toggle-arrow"></span>
+      </button>
+      <div class="month-items" id="items-2701">
+        <button class="nav-item" id="nav-270105" onclick="loadSession('Session_20270105.html','nav-270105','2701')"><span class="nav-num">01/05(화)</span> 4화. 바른생활 사나이 <span class="nav-tag">회화</span></button>
+        <button class="nav-item" id="nav-270107" onclick="loadSession('Session_20270107.html','nav-270107','2701')"><span class="nav-num">01/07(목)</span> 5화. 참! 잘했어요 <span class="nav-tag">회화</span></button>
+        <button class="nav-item" id="nav-270112" onclick="loadSession('Session_20270112.html','nav-270112','2701')"><span class="nav-num">01/12(화)</span> 6화. 추억의 학생식당 <span class="nav-tag">회화</span></button>
+        <button class="nav-item" id="nav-270114" onclick="loadSession('Session_20270114.html','nav-270114','2701')"><span class="nav-num">01/14(목)</span> 7화. 휴일인 듯 휴일 아닌… <span class="nav-tag">회화</span></button>
+        <button class="nav-item" id="nav-270119" onclick="loadSession('Session_20270119.html','nav-270119','2701')"><span class="nav-num">01/19(화)</span> 8화. 커피 투혼 <span class="nav-tag">회화</span></button>
+        <button class="nav-item" id="nav-270121" onclick="loadSession('Session_20270121.html','nav-270121','2701')"><span class="nav-num">01/21(목)</span> 9화. 연애의 정석 <span class="nav-tag">회화</span></button>
+        <button class="nav-item" id="nav-270126" onclick="loadSession('Session_20270126.html','nav-270126','2701')"><span class="nav-num">01/26(화)</span> 10화. 위험해요 진수 씨~!! <span class="nav-tag">회화</span></button>
+        <button class="nav-item" id="nav-270128" onclick="loadSession('Session_20270128.html','nav-270128','2701')"><span class="nav-num">01/28(목)</span> 11화. 강아지와 고양이 <span class="nav-tag">회화</span></button>
+      </div>
+    </div>
       </div>
     </div>
 
@@ -226,8 +249,8 @@
         <div class="hero-title">일본어 <span>학습노트</span></div>
         <div class="hero-desc">수업별 핵심 문법·회화 연습 자료를 월별로 확인하세요.</div>
         <div class="hero-stats">
-          <div class="hstat"><div class="hstat-n">52</div><div class="hstat-l">Sessions</div></div>
-          <div class="hstat"><div class="hstat-n">11</div><div class="hstat-l">Months</div></div>
+          <div class="hstat"><div class="hstat-n">61</div><div class="hstat-l">Sessions</div></div>
+          <div class="hstat"><div class="hstat-n">13</div><div class="hstat-l">Months</div></div>
           <div class="hstat"><div class="hstat-n">3</div><div class="hstat-l">Appendix</div></div>
           <div class="hstat"><div class="hstat-n">JP·RO·KR</div><div class="hstat-l">Languages</div></div>
         </div>
@@ -237,7 +260,7 @@
 
       <!-- Filter Tabs -->
       <div class="filter-bar">
-        <button class="ftab active" data-m="all" onclick="filterMonth('all')">전체 <span class="ftab-cnt">52</span></button>
+        <button class="ftab active" data-m="all" onclick="filterMonth('all')">전체 <span class="ftab-cnt">61</span></button>
         <button class="ftab" data-m="01" onclick="filterMonth('01')">1월 <span class="ftab-cnt">3</span></button>
         <button class="ftab" data-m="02" onclick="filterMonth('02')">2월 <span class="ftab-cnt">8</span></button>
         <button class="ftab" data-m="03" onclick="filterMonth('03')">3월 <span class="ftab-cnt">5</span></button>
@@ -249,6 +272,8 @@
         <button class="ftab" data-m="09" onclick="filterMonth('09')">9월 <span class="ftab-cnt">7</span></button>
         <button class="ftab" data-m="10" onclick="filterMonth('10')">10월 <span class="ftab-cnt">2</span></button>
         <button class="ftab" data-m="11" onclick="filterMonth('11')">11월 <span class="ftab-cnt">5</span></button>
+        <button class="ftab" data-m="12" onclick="filterMonth('12')">12월 <span class="ftab-cnt">1</span></button>
+        <button class="ftab" data-m="2701" onclick="filterMonth('2701')">2027년 1월 <span class="ftab-cnt">8</span></button>
       </div>
 
       <!-- Cards Grid -->
@@ -888,6 +913,114 @@
             </div>
           </div>
 
+          <div class="ncard" data-m="12" onclick="loadSession('Session_20261222.html','nav-1222','12')">
+            <div class="ncard-thumb t12">
+              <span class="ncard-badge">회화</span>
+              <div class="ncard-grammar" lang="ja">オレンジデー</div>
+            </div>
+            <div class="ncard-body">
+              <div class="ncard-meta"><span class="ncard-cat">회화</span><span class="ncard-date">2026.12.22(화)</span></div>
+              <div class="ncard-title">1화. 오렌지데이</div>
+              <div class="ncard-sub">4월 14일 · 향기 · 선물 건네기</div>
+            </div>
+          </div>
+
+          <div class="ncard" data-m="2701" onclick="loadSession('Session_20270105.html','nav-270105','2701')">
+            <div class="ncard-thumb t01">
+              <span class="ncard-badge">회화</span>
+              <div class="ncard-grammar" lang="ja">ボランティアに<br>行くんです</div>
+            </div>
+            <div class="ncard-body">
+              <div class="ncard-meta"><span class="ncard-cat">회화</span><span class="ncard-date">2027.01.05(화)</span></div>
+              <div class="ncard-title">4화. 바른생활 사나이</div>
+              <div class="ncard-sub">어린이날 · 봉사 활동 · 같이 가도 되는지 묻기</div>
+            </div>
+          </div>
+
+          <div class="ncard" data-m="2701" onclick="loadSession('Session_20270107.html','nav-270107','2701')">
+            <div class="ncard-thumb t01">
+              <span class="ncard-badge">회화</span>
+              <div class="ncard-grammar" lang="ja">母の日<br>両親の日</div>
+            </div>
+            <div class="ncard-body">
+              <div class="ncard-meta"><span class="ncard-cat">회화</span><span class="ncard-date">2027.01.07(목)</span></div>
+              <div class="ncard-title">5화. 참! 잘했어요</div>
+              <div class="ncard-sub">어머니의 날 · 어버이날 · 카네이션</div>
+            </div>
+          </div>
+
+          <div class="ncard" data-m="2701" onclick="loadSession('Session_20270112.html','nav-270112','2701')">
+            <div class="ncard-thumb t01">
+              <span class="ncard-badge">회화</span>
+              <div class="ncard-grammar" lang="ja">道に迷って<br>しまったんです</div>
+            </div>
+            <div class="ncard-body">
+              <div class="ncard-meta"><span class="ncard-cat">회화</span><span class="ncard-date">2027.01.12(화)</span></div>
+              <div class="ncard-title">6화. 추억의 학생식당</div>
+              <div class="ncard-sub">약속에 늦은 이유 · 학생 식당</div>
+            </div>
+          </div>
+
+          <div class="ncard" data-m="2701" onclick="loadSession('Session_20270114.html','nav-270114','2701')">
+            <div class="ncard-thumb t01">
+              <span class="ncard-badge">회화</span>
+              <div class="ncard-grammar" lang="ja">先生の日</div>
+            </div>
+            <div class="ncard-body">
+              <div class="ncard-meta"><span class="ncard-cat">회화</span><span class="ncard-date">2027.01.14(목)</span></div>
+              <div class="ncard-title">7화. 휴일인 듯 휴일 아닌…</div>
+              <div class="ncard-sub">단골 가게 · 스승의 날 · 공휴일</div>
+            </div>
+          </div>
+
+          <div class="ncard" data-m="2701" onclick="loadSession('Session_20270119.html','nav-270119','2701')">
+            <div class="ncard-thumb t01">
+              <span class="ncard-badge">회화</span>
+              <div class="ncard-grammar" lang="ja">眠そうですね</div>
+            </div>
+            <div class="ncard-body">
+              <div class="ncard-meta"><span class="ncard-cat">회화</span><span class="ncard-date">2027.01.19(화)</span></div>
+              <div class="ncard-title">8화. 커피 투혼</div>
+              <div class="ncard-sub">기말시험 · 데이트 · 커피</div>
+            </div>
+          </div>
+
+          <div class="ncard" data-m="2701" onclick="loadSession('Session_20270121.html','nav-270121','2701')">
+            <div class="ncard-thumb t01">
+              <span class="ncard-badge">회화</span>
+              <div class="ncard-grammar" lang="ja">車で行きませんか</div>
+            </div>
+            <div class="ncard-body">
+              <div class="ncard-meta"><span class="ncard-cat">회화</span><span class="ncard-date">2027.01.21(목)</span></div>
+              <div class="ncard-title">9화. 연애의 정석</div>
+              <div class="ncard-sub">놀이공원 · 면허 · 장롱면허</div>
+            </div>
+          </div>
+
+          <div class="ncard" data-m="2701" onclick="loadSession('Session_20270126.html','nav-270126','2701')">
+            <div class="ncard-thumb t01">
+              <span class="ncard-badge">회화</span>
+              <div class="ncard-grammar" lang="ja">化粧しても<br>いいですか</div>
+            </div>
+            <div class="ncard-body">
+              <div class="ncard-meta"><span class="ncard-cat">회화</span><span class="ncard-date">2027.01.26(화)</span></div>
+              <div class="ncard-title">10화. 위험해요 진수 씨~!!</div>
+              <div class="ncard-sub">맨얼굴 · 차 안 메이크업</div>
+            </div>
+          </div>
+
+          <div class="ncard" data-m="2701" onclick="loadSession('Session_20270128.html','nav-270128','2701')">
+            <div class="ncard-thumb t01">
+              <span class="ncard-badge">회화</span>
+              <div class="ncard-grammar" lang="ja">どっちがいいですか</div>
+            </div>
+            <div class="ncard-body">
+              <div class="ncard-meta"><span class="ncard-cat">회화</span><span class="ncard-date">2027.01.28(목)</span></div>
+              <div class="ncard-title">11화. 강아지와 고양이</div>
+              <div class="ncard-sub">할인 · 캐릭터 머리띠 · 어느 쪽</div>
+            </div>
+          </div>
+
         </div><!-- /cards-grid -->
       </div><!-- /cards-area -->
 
@@ -1021,8 +1154,12 @@ function filterMonth(mm) {
 window.addEventListener('message', function(e) {
   if (e.data === 'showHome') showHome();
   if (e.data && e.data.openSession) {
-    var m = /^Session_\d{4}(\d\d)(\d\d)\.html$/.exec(e.data.openSession);
-    if (m) loadSession(e.data.openSession, 'nav-' + m[1] + m[2], m[1]);
+    var m = /^Session_(\d\d)(\d\d)(\d\d)(\d\d)\.html$/.exec(e.data.openSession);
+    if (m) {
+      // 2026년은 월(MM), 2027년부터는 연월(YYMM)을 키로 쓴다
+      var y = m[1] + m[2] === '2026' ? '' : m[2];
+      loadSession(e.data.openSession, 'nav-' + y + m[3] + m[4], y + m[3]);
+    }
   }
 });
 </script>
