@@ -112,6 +112,11 @@ def mmdd(d):
     return f'{d[4:6]}/{d[6:]}({w})'
 
 
+def label(k):
+    """월 키: 2026년은 MM, 2027년부터는 YYMM."""
+    return f'{int(k)}월' if len(k) == 2 else f'20{k[:2]}년 {int(k[2:])}월'
+
+
 def main():
     pairs = collect()
     dic = json.load(open(DICT, encoding='utf-8'))
@@ -133,7 +138,8 @@ def main():
     kanji = {c for x in items for c in x['word'] if '一' <= c <= '鿿' or c == '々'}
     by_month = collections.OrderedDict()
     for x in items:
-        by_month.setdefault(min(x['sessions'])[4:6], []).append(x)
+        d = min(x['sessions'])
+        by_month.setdefault(d[4:6] if d[:4] == '2026' else d[2:6], []).append(x)
     today = datetime.date.today()
     upd = f'{today:%Y.%m.%d}({W[today.weekday()]})'
     secs = []
@@ -152,9 +158,9 @@ def main():
                 f'<div class="kj-ro">{ro}</div><div class="kj-ko">{html.escape(x["ko"])}</div>'
                 f'<div class="kj-meta"><span class="kj-pos">{x["pos"]}</span>'
                 f'<button class="kj-src" data-file="Session_{first}.html" title="처음 나온 수업 열기">{mmdd(first)}</button></div></div>')
-        secs.append(f'<section class="kj-sec" data-m="{mm}"><div class="kj-sec-head">{int(mm)}월 교재'
+        secs.append(f'<section class="kj-sec" data-m="{mm}"><div class="kj-sec-head">{label(mm)} 교재'
                     f'<span class="kj-sec-cnt">{len(xs)}단어</span></div><div class="kj-grid">{"".join(cards)}</div></section>')
-    chips = ''.join(f'<button class="kj-chip" data-m="{mm}">{int(mm)}월</button>' for mm in by_month)
+    chips = ''.join(f'<button class="kj-chip" data-m="{mm}">{label(mm)}</button>' for mm in by_month)
     js = r'''<script>
 (function(){
 var q=document.getElementById('kj-q'),cur='all';
